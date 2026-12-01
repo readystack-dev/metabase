@@ -25,7 +25,7 @@ RUN apt-get update && \
     apt-get -y --download-only --no-install-recommends install \
       git ca-certificates curl xz-utils python3 && \
     mkdir -p /build-debs && (cp /var/cache/apt/archives/*.deb /build-debs/ 2>/dev/null || true) && echo "vendored $(ls -1 /build-debs/*.deb 2>/dev/null | wc -l) build-debs"
-FROM eclipse-temurin:25-jre-noble@sha256:f3dd0838e69b881cc382237d5901e74ae3705b1056ad964b2e0e523b174fef99 AS debvendor
+FROM eclipse-temurin:25-jre-noble@sha256:3c39d67240da0cba66135053dc9a2b904359007ad324b60a82831bb0a1625fb8 AS debvendor
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get -y --download-only --no-install-recommends dist-upgrade && \

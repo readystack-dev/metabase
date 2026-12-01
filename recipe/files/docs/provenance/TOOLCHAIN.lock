@@ -17,7 +17,7 @@
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1277,
+  "chain_id": 1313,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -32,7 +32,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:f3dd0838e69b881cc382237d5901e74ae3705b1056ad964b2e0e523b174fef99",
+      "digest": "sha256:3c39d67240da0cba66135053dc9a2b904359007ad324b60a82831bb0a1625fb8",
       "ref": "eclipse-temurin:25-jre-noble",
       "role": "base"
     }
@@ -99,9 +99,9 @@
     ],
     "ref": "v0.65.7.4",
     "repo": "https://github.com/metabase/metabase",
-    "source_date_epoch": 1795849182,
+    "source_date_epoch": 1796071858,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v0.65.7.4-CE-ubuntu24.04-r1 was cut (2026-11-28T06:59:42Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 615478ea918f, dated 2026-11-27T11:29:01Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v0.65.7.4-CE-ubuntu24.04-r2 was cut (2026-11-30T20:50:58Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 615478ea918f, dated 2026-11-27T11:29:01Z (source.commit_epoch).",
     "source_prep": [
       "rm -rf enterprise LICENSE-MCL.txt"
     ],

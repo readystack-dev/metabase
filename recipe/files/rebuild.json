@@ -6,9 +6,9 @@
       "ref": "eclipse-temurin:25-jdk-noble@sha256:589ff4cc3f71aab462e7048a47a0d10edf57fbccde3fceea2281e610bf5880b4"
     },
     {
-      "digest": "sha256:334f294a3edd3fc7c2a7b12ed0f4b3f43c2e9bd39de2867996b4ae6a652721bf",
-      "layout": "bases/eclipse-temurin_25-jre-noble_f3dd0838e69b.oci",
-      "ref": "eclipse-temurin:25-jre-noble@sha256:f3dd0838e69b881cc382237d5901e74ae3705b1056ad964b2e0e523b174fef99"
+      "digest": "sha256:0744156f122ac20cabae7b5ea800b6c54fc62d0eecee2fbdac39c7503e9581ec",
+      "layout": "bases/eclipse-temurin_25-jre-noble_3c39d67240da.oci",
+      "ref": "eclipse-temurin:25-jre-noble@sha256:3c39d67240da0cba66135053dc9a2b904359007ad324b60a82831bb0a1625fb8"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795849182,
-    "tree_hash": "sha256:79ee0f9eb97e514d78e6c0782ce037cbeac37d2acbb016473072736c5b202060"
+    "source_date_epoch": 1796071858,
+    "tree_hash": "sha256:d00640be946acacc2bc60599ae5cff1ad30e71d7d7f83ed07419c5a4794502cb"
   },
   "probe": {
     "http_path": "/api/health",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:cddbf420eea2752f483eebaeaf4e87969213050804f3b6e09d87f5d00bc3a1c7",
-    "image_manifest_digest": "sha256:547ba779f4e5cefb18a04ba9d880b45fd6f2a08d97ced2410a0e4be282ac9cf3",
-    "name": "docker.io/readystack/metabase:v0.65.7.4-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:4fdfef7926e00395de841886e21be1538e605824b6561ab3b67a0891b2dfc4cf",
+    "image_manifest_digest": "sha256:55f78683c6e78074215bf2ee312ccbfd7911f0b37b343ae52f89a60558cd2e48",
+    "name": "docker.io/readystack/metabase:v0.65.7.4-CE-ubuntu24.04-r2"
   }
 }
