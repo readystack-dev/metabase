@@ -1,2 +1,2 @@
 eclipse-temurin:25-jdk-noble@sha256:589ff4cc3f71aab462e7048a47a0d10edf57fbccde3fceea2281e610bf5880b4	bases/eclipse-temurin_25-jdk-noble_589ff4cc3f71.oci
-eclipse-temurin:25-jre-noble@sha256:3c39d67240da0cba66135053dc9a2b904359007ad324b60a82831bb0a1625fb8	bases/eclipse-temurin_25-jre-noble_3c39d67240da.oci
+eclipse-temurin:25-jre-noble@sha256:04c0a4b8142d7076cdf29a1620086935887ecb45568a24fb881234863a94ef7a	bases/eclipse-temurin_25-jre-noble_04c0a4b8142d.oci

@@ -2,8 +2,8 @@
   "schema": "kitforge.source_tree_hash.v1",
   "slug": "metabase",
   "repo": "https://github.com/metabase/metabase",
-  "ref": "v0.65.7.4",
-  "commit": "615478ea918fa1488412a846f0380609d7f3d54b",
-  "tree_listing_sha256": "bc9cd78b4e7612ed25c8228d051af90d19c31a2f7b08bf1224400eb47a726ada",
-  "file_count": 20068
+  "ref": "v0.65.8",
+  "commit": "b59d8150e05887a72ba890f547d0086c54ac704d",
+  "tree_listing_sha256": "4695f4925b107149183cf988c2e9ec961a9c99c0b1ede961a74a68d506089037",
+  "file_count": 20067
 }

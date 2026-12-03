@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "metabase",
   "repo": "https://github.com/metabase/metabase",
-  "ref": "v0.65.7.4",
-  "commit": "615478ea918fa1488412a846f0380609d7f3d54b",
+  "ref": "v0.65.8",
+  "commit": "b59d8150e05887a72ba890f547d0086c54ac704d",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,
